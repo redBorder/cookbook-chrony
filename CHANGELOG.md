@@ -1,6 +1,13 @@
 cookbook-chrony CHANGELOG
 ===============
 
+## 0.0.7
+
+  - Miguel Negrón
+    - [01f3c95] Merge pull request #9 from redBorder/feature/sbom
+  - manegron
+    - [01f3c95] Generate the SBOM and the vulnerability report of each release
+
 ## 0.0.6
 
   - manegron
