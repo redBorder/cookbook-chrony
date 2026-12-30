@@ -1,6 +1,13 @@
 cookbook-chrony CHANGELOG
 ===============
 
+## 0.0.8
+
+  - Miguel Negrón
+    - [5ac1249] Merge pull request #10 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [b87b56e] Pin the CI tools and restrict the workflow token
+
 ## 0.0.7
 
   - Miguel Negrón
