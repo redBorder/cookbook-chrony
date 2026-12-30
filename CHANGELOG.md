@@ -1,6 +1,13 @@
 cookbook-chrony CHANGELOG
 ===============
 
+## 0.0.9
+
+  - Miguel Negrón
+    - [135ddbe] Merge pull request #14 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [038d40b] Update the pinned actions to their Node 24 versions
+
 ## 0.0.8
 
   - Miguel Negrón
